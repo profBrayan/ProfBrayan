@@ -5,8 +5,6 @@
 
 - 📄 Meu Lattes: [http://lattes.cnpq.br/1086930259494336](http://lattes.cnpq.br/1086930259494336)
 
-- 💬 Whatsapp: [(62)99350-7979](https://api.whatsapp.com/send?phone=62993507979)
-
 </p>
 
 <h1 align="center">PORTFÓLIO</h1>
