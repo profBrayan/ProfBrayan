@@ -1,10 +1,6 @@
 
 <h1 align="center">Me chamo Brayan e este é o meu portfólio</h1>
 
-- 📄 Meu LinkedIn: [https://br.linkedin.com/in/profbrayan](https://br.linkedin.com/in/profbrayan) 
-
-- 📄 Meu Lattes: [http://lattes.cnpq.br/1086930259494336](http://lattes.cnpq.br/1086930259494336)
-
 </p>
 
 <h1 align="center">PORTFÓLIO</h1>
